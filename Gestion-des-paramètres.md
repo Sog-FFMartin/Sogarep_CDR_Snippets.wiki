@@ -1,4 +1,4 @@
-``Function GetPar(sKey as String)`
+`Function GetPar(sKey as String)`
    
    `Dim ws as Worksheet: Set ws = ThisWorkbook.Sheets("Parameters")`
    `Dim i as Integer: i = 2`
@@ -13,4 +13,4 @@
 
    `MsgBox("Le paramètre [" & skey & "] n'existe pas")`
 
-`End Function``
+`End Function`
